@@ -18,3 +18,5 @@
 #embed("./0008/malleable-software", numbering: true)[可塑软件]
 
 #embed("./0008/local-first", numbering: true)[本地优先]
+
+#embed("./0008/universal-version-control", numbering: true)[通用版本控制]
