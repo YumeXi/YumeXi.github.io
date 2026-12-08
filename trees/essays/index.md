@@ -12,3 +12,4 @@ taxon: Essays
 [-](./0006-note-naming-and-permalinks.typst#:embed)
 [-](./0007-write-while-learning.typst#:embed)
 [-](./0008-thought-tools.typst#:embed)
+[-迈向新系统语言: 「Better C」吗，别吧 ?](./0009-towards-better-c-or-not.typst#:embed)

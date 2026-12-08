@@ -1,0 +1,16 @@
+#import "../_lib/kodama.typ": *
+
+#import "../entities.typ": *
+
+#metadata((
+  "title": "Towards a new system language: Better C or not?",
+  "page-title": "Towards a new system language: Better C or not?",
+  date: "2026 年 12 月 8 日",
+  author: local("/about/hopo/index", text: "燎原火魄"),
+  status: "draft",
+  asref: true
+))
+
+#subtree(title: "摘要", slug: "0009-summary", numbering: true)[
+本文以「Better C 能作为成功之路吗？」为起点，经由对新近流行系统语言的分析，及对函数式编程特性的吸纳，逐步构造一套次世代「系统编程语言」的新标准。
+]
