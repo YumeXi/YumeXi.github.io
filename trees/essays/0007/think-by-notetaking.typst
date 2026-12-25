@@ -1,0 +1,44 @@
+#import "../../_lib/kodama.typ": *
+
+#show: kodama
+
+#metadata((
+  "title": "用笔记思想",
+  "page-title": "用笔记思想",
+  date: "2026 年 12 月 25 日",
+  author: local("/about/hopo/index", text: "燎原火魄"),
+  asref: true
+))
+
+标题的两种断句都在强调同一原则：#external("https://zettelkasten.de/posts/zettelkasten-improves-thinking-writing/#improve-thinking-by-writing-why-you-should-take-notes-impthink")[使笔记成为容纳思想的空间。]
+
+写作并不是总服务于一种目的，恰恰相反，至少存在两种不同的写作：
+
+- 为思考而写〔writing for thinking〕 vs. 
+- 为沟通而写作〔writing for communication〕
+
+我们所期望的，就是在作笔记一事上，尽力而为地为思考而写作。
+
+笔者个人践行（正在尝试）的全流程是：
+
+#subtree(title: "如何阅读", slug: "how-to-reading", numbering: true, taxon: "Procedure")[
+
+1. 衡量某篇文章/某本书在你心里的价值
+2. 阅读它，但是不需要太过仔细，可以根据 (1). 中你对它的期望调整。如果在某处段落以一种未曾想过的方式感到认同或者反对，亦或是无法理解它，那就#external("https://zettelkasten.de/posts/making-proper-marks-in-books/")[做标记]；或者，如果对此有所思考，那就简洁扼要地在便签上把它记下来并贴上去（当然，你也应该留下指向的位置）。
+3. 初次阅读后，如果你觉得它值得再次阅读，那就一边复阅并重复 (2).
+4. 同时，一边加深对原来的标记段落和笔记的思考。
+  - 能否从段落中提取出新的要点？能否从笔记提出新的问题？能否用它们来复习书本内容以减缓遗忘？或更进一步，链接起它们以及旧有的知识？原来不明白的段落，现在能否明白，或是认定其为写得不好的赘余？
+5. 如果你认为它不值得再次完整阅读，那就重新审视你做过的标记与笔记，利用 (4). 从中收集有价值的信息。
+6. 最后，将这些笔记一并存档起来。你可以摘录你认为值得的标记段落，不过最好还是针对它们写出有更价值的笔记。
+]
+
+对于笔记本身，则有数个关注点#strike[（Quoted/copied heavily from #external("https://zettelkasten.de/posts/zettelkasten-improves-thinking-writing/#criteria-to-improve-your-notes")[here]）]：
+
+#subtree(title: "笔记的准则", slug: "criteria-on-notes", numbering: true, taxon: "Principle")[
+
+1. 作为「第二记忆」，*信息*必不可少：预期后日想从笔记上首先得到什么要点，就写什么。
+  - 若将这里列出的关注点作为对来源中原文的重新阐述，便属于笔者对此的实践。
+2. 自然而然地，笔记应该带来*刺激*：来日的这场不期而遇（至少在最后一次阅读以后）应当能使大脑开始思考，无论是链接旧信息还是产出新问题。否则，它就根本没有带来有效信息。
+3. *原子性*的雏形，要点分离：要点分离有助于思考最重点，也让你能思考两个不同的要点是否在你的观点中得到一致地展开。另参见#local("./0005/atomicity", text: "常青笔记的原子性")和#external("https://zettelkasten.de/posts/principle-of-atomicity-difference-between-principle-and-implementation/")[原子性的原理与实践]
+4. 系统的内在复杂性，*自主性*，亦或者与其他笔记以及整个系统的*联通性*：按理来说，从核心主题统一的一本书中得到的笔记联通性本身就不会太差。但是如果笔记在不同书籍或文章之间孤立存在，就不能起到令人期待的作用。所以，为了提升系统的自主性，需要扩大系统的规模，并且进行跨主题的互相引用，以期在增大元素数量的同时增大它们之间的*链接*的数量。
+]
