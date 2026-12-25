@@ -21,7 +21,7 @@
 
 笔者个人践行（正在尝试）的全流程是：
 
-#subtree(title: "如何阅读", slug: "how-to-reading", numbering: true, taxon: "Procedure")[
+#subtree(title: "如何阅读", slug: "how-to-read", numbering: true, taxon: "Procedure")[
 
 1. 衡量某篇文章/某本书在你心里的价值
 2. 阅读它，但是不需要太过仔细，可以根据 (1). 中你对它的期望调整。如果在某处段落以一种未曾想过的方式感到认同或者反对，亦或是无法理解它，那就#external("https://zettelkasten.de/posts/making-proper-marks-in-books/")[做标记]；或者，如果对此有所思考，那就简洁扼要地在便签上把它记下来并贴上去（当然，你也应该留下指向的位置）。
